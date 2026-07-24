@@ -1,48 +1,42 @@
-# Artificial Intelligence Lab - Experiment 02
+# 🤖 Artificial Intelligence Lab 2
 
-## 📚 Objective
+A collection of beginner-friendly Artificial Intelligence and Machine Learning programs developed as part of the AI Laboratory coursework.
 
-This experiment introduces two of the most widely used Artificial Intelligence and Machine Learning libraries in Python:
-
-- **Scikit-learn**
-- **TensorFlow**
-
-The experiment demonstrates:
-
-- Logistic Regression using the Iris Dataset
-- Neural Network Classification using TensorFlow
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-orange?logo=scikitlearn)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-Deep%20Learning-FF6F00?logo=tensorflow)
+![License](https://img.shields.io/badge/License-Educational-green)
 
 ---
 
-## 📖 Experiment Details
+## 📖 About
 
-### Part 1
-Implementation of **Logistic Regression** using the Iris dataset provided by Scikit-learn.
+This repository contains implementations of basic AI and Machine Learning algorithms using **Scikit-learn** and **TensorFlow**.
 
-Topics Covered:
-
-- Dataset Loading
-- Train-Test Split
-- Logistic Regression
-- Model Training
-- Accuracy Evaluation
+The programs are designed for educational purposes and demonstrate fundamental concepts such as classification, regression, and neural networks.
 
 ---
 
-### Part 2
+## 📂 Repository Contents
 
-Implementation of a simple **Artificial Neural Network (ANN)** using TensorFlow.
+| File | Description |
+|------|-------------|
+| `Program1.py` | Logistic Regression using the Iris Dataset |
+| `Program2.py` | Simple Artificial Neural Network using TensorFlow |
+| `KNN.py` | K-Nearest Neighbors (KNN) Classification |
+| `DecisionTree.py` | Decision Tree Classifier |
+| `LinearRegression.py` | Simple Linear Regression Example |
+| `AI EXP-02.pdf` | Lab Manual |
 
-Topics Covered:
+---
 
-- One-Hot Encoding
-- Sequential Model
-- Dense Layers
-- ReLU Activation
-- Softmax Output Layer
-- Model Compilation
-- Training
-- Testing
+## 🚀 Algorithms Covered
+
+- ✅ Logistic Regression
+- ✅ Artificial Neural Network (TensorFlow)
+- ✅ K-Nearest Neighbors (KNN)
+- ✅ Decision Tree Classification
+- ✅ Linear Regression
 
 ---
 
@@ -55,17 +49,7 @@ Topics Covered:
 
 ---
 
-## 📂 Files
-
-| File | Description |
-|------|-------------|
-| Program2.py | Python source code |
-| AI EXP-02.pdf | Lab Experiment Manual |
-| README.md | Project Documentation |
-
----
-
-## ▶️ Installation
+## 📦 Installation
 
 Clone the repository
 
@@ -82,43 +66,47 @@ cd Artificial_Intelligence_Lab_2
 Install dependencies
 
 ```bash
-pip install -r requirements.txt
+pip install scikit-learn tensorflow numpy
 ```
 
-Run the program
+---
+
+## ▶️ Run Any Program
+
+Example:
 
 ```bash
-python Program2.py
+python Program1.py
 ```
 
----
+or
 
-## 📦 Requirements
-
+```bash
+python KNN.py
 ```
-scikit-learn
-tensorflow
-numpy
-```
-
----
-
-## 📊 Expected Output
-
-- Logistic Regression Accuracy
-- Neural Network Accuracy
 
 ---
 
 ## 🎯 Learning Outcomes
 
-After completing this experiment, one should understand:
+After completing these programs, you will understand:
 
-- Machine Learning using Scikit-learn
-- Deep Learning basics using TensorFlow
-- Classification Models
+- Machine Learning basics
+- Supervised Learning
+- Classification Algorithms
+- Regression Models
 - Neural Networks
-- Model Evaluation
+- Model Training and Evaluation
+
+---
+
+## 📚 Future Improvements
+
+- Support Vector Machine (SVM)
+- Naive Bayes Classifier
+- Random Forest
+- K-Means Clustering
+- Principal Component Analysis (PCA)
 
 ---
 
@@ -130,4 +118,4 @@ Artificial Intelligence & Machine Learning (AIML)
 
 ---
 
-⭐ If you found this repository useful, consider giving it a star.
+### ⭐ If you found this repository helpful, consider giving it a star!
